@@ -1,0 +1,336 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A6172F40-DAF0-4650-9A2D-C424E9F58A23}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>smallInventory</RootNamespace>
+    <AssemblyName>smallInventory</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClsGlobal.cs" />
+    <Compile Include="Invoices\AddInvoiceScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoiceScreen.Designer.cs">
+      <DependentUpon>AddInvoiceScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddExpensesInvoiceScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddExpensesInvoiceScreen.Designer.cs">
+      <DependentUpon>AddExpensesInvoiceScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddPurchaseScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddPurchaseScreen.Designer.cs">
+      <DependentUpon>AddPurchaseScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddReturnPurchaseScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddReturnPurchaseScreen.Designer.cs">
+      <DependentUpon>AddReturnPurchaseScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddReturnSaleScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddReturnSaleScreen.Designer.cs">
+      <DependentUpon>AddReturnSaleScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddSaleScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\AddInvoices\AddSaleScreen.Designer.cs">
+      <DependentUpon>AddSaleScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\Controls\InvoiceInfoCtrl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Invoices\Controls\InvoiceInfoCtrl.Designer.cs">
+      <DependentUpon>InvoiceInfoCtrl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\InvoiceInfoScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\InvoiceInfoScreen.Designer.cs">
+      <DependentUpon>InvoiceInfoScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\MainInvoicesScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\MainInvoicesScreen.Designer.cs">
+      <DependentUpon>MainInvoicesScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoices\ShowAllInvoicesScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoices\ShowAllInvoicesScreen.Designer.cs">
+      <DependentUpon>ShowAllInvoicesScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login\CurrentUserScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\CurrentUserScreen.Designer.cs">
+      <DependentUpon>CurrentUserScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login\frmLoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\frmLoginScreen.Designer.cs">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\Batches\UpdateBatchInfoScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\Batches\UpdateBatchInfoScreen.Designer.cs">
+      <DependentUpon>UpdateBatchInfoScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CashFlowReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CashFlowReport.Designer.cs">
+      <DependentUpon>CashFlowReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\Add_UpdateProductScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\Add_UpdateProductScreen.Designer.cs">
+      <DependentUpon>Add_UpdateProductScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\AllProductsScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\AllProductsScreen.Designer.cs">
+      <DependentUpon>AllProductsScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\Batches\AllBatchesForProductScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\Batches\AllBatchesForProductScreen.Designer.cs">
+      <DependentUpon>AllBatchesForProductScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\Batches\BatchInfoScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\Batches\BatchInfoScreen.Designer.cs">
+      <DependentUpon>BatchInfoScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\Batches\AllStockMovementsOfBatchScreencs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\Batches\AllStockMovementsOfBatchScreencs.Designer.cs">
+      <DependentUpon>AllStockMovementsOfBatchScreencs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\FindProductScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\FindProductScreen.Designer.cs">
+      <DependentUpon>FindProductScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Products\ProductsMainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Products\ProductsMainScreen.Designer.cs">
+      <DependentUpon>ProductsMainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Users\Controllers\CtrlUserInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Users\Controllers\CtrlUserInfo.Designer.cs">
+      <DependentUpon>CtrlUserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\Add_UpdateScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\Add_UpdateScreen.Designer.cs">
+      <DependentUpon>Add_UpdateScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\FindUserScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\FindUserScreen.Designer.cs">
+      <DependentUpon>FindUserScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\ShowUsersScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\ShowUsersScreen.Designer.cs">
+      <DependentUpon>ShowUsersScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\UsersMainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\UsersMainScreen.Designer.cs">
+      <DependentUpon>UsersMainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\UsersScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\UsersScreen.Designer.cs">
+      <DependentUpon>UsersScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI_Utilies.cs" />
+    <EmbeddedResource Include="Invoices\AddInvoiceScreen.resx">
+      <DependentUpon>AddInvoiceScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\AddInvoices\AddExpensesInvoiceScreen.resx">
+      <DependentUpon>AddExpensesInvoiceScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\AddInvoices\AddPurchaseScreen.resx">
+      <DependentUpon>AddPurchaseScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\AddInvoices\AddReturnPurchaseScreen.resx">
+      <DependentUpon>AddReturnPurchaseScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\AddInvoices\AddReturnSaleScreen.resx">
+      <DependentUpon>AddReturnSaleScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\AddInvoices\AddSaleScreen.resx">
+      <DependentUpon>AddSaleScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\Controls\InvoiceInfoCtrl.resx">
+      <DependentUpon>InvoiceInfoCtrl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\InvoiceInfoScreen.resx">
+      <DependentUpon>InvoiceInfoScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\MainInvoicesScreen.resx">
+      <DependentUpon>MainInvoicesScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Invoices\ShowAllInvoicesScreen.resx">
+      <DependentUpon>ShowAllInvoicesScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\CurrentUserScreen.resx">
+      <DependentUpon>CurrentUserScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\frmLoginScreen.resx">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\Add_UpdateProductScreen.resx">
+      <DependentUpon>Add_UpdateProductScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\AllProductsScreen.resx">
+      <DependentUpon>AllProductsScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\Batches\AllBatchesForProductScreen.resx">
+      <DependentUpon>AllBatchesForProductScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\Batches\AllStockMovementsOfBatchScreencs.resx">
+      <DependentUpon>AllStockMovementsOfBatchScreencs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\Batches\BatchInfoScreen.resx">
+      <DependentUpon>BatchInfoScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\Batches\UpdateBatchInfoScreen.resx">
+      <DependentUpon>UpdateBatchInfoScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\FindProductScreen.resx">
+      <DependentUpon>FindProductScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Products\ProductsMainScreen.resx">
+      <DependentUpon>ProductsMainScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Reports\CashFlowReport.resx">
+      <DependentUpon>CashFlowReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Controllers\CtrlUserInfo.resx">
+      <DependentUpon>CtrlUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\Add_UpdateScreen.resx">
+      <DependentUpon>Add_UpdateScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\FindUserScreen.resx">
+      <DependentUpon>FindUserScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\ShowUsersScreen.resx">
+      <DependentUpon>ShowUsersScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\UsersMainScreen.resx">
+      <DependentUpon>UsersMainScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BuisnessLayer\BuisnessLayer.csproj">
+      <Project>{68fc6e2b-92c7-4620-ac53-8ce73bdd7217}</Project>
+      <Name>BuisnessLayer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SharedLayer\SharedLayer.csproj">
+      <Project>{b437bfa1-dcec-49d3-aef1-488af51a19fc}</Project>
+      <Name>SharedLayer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
