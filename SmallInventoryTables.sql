@@ -17,7 +17,7 @@ ProductName nvarchar(80) not null unique,
 
 Notes nvarchar(2000) null,
 CreatedByUserId int foreign key references Users(UserId) not null,
-AddDateTime dateTime2 default getdate() not null)
+AddDateTime dateTime2 default  GETUTCDATE() not null)
 
 
 create table InvoiceTypes(
